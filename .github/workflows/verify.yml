@@ -15,7 +15,7 @@ jobs:
           node --version
           python3 --version
           node --check docs/app.js
-          node --test tests/decision.test.js
+          node --test tests/*.test.js
           node cli.js verify examples/decision.json
       - name: Cross-check 4 cases × 32 portfolios with rational arithmetic
         run: python3 tests/oracle.py

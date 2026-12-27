@@ -145,6 +145,6 @@ const RiskLab = (() => {
       throw new Error('Record does not match recalculation');
     return r.inputs;
   }
-  return {version,controls,risks,bounds,initial,solve,record,replay};
+  return {version,controls,risks,bounds,initial,validate,solve,record,replay};
 })();
 if(typeof module!=='undefined') module.exports=RiskLab;
