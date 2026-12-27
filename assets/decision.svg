@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" font-family="Arial,Helvetica,sans-serif">
+<title>Cyber Risk Intelligence, two synthetic evidence states</title>
+<desc>Annual probability of losing over R$750,000 falls from 19.13% to 3.67% when evidence for two controls is updated. Control spend is unchanged.</desc>
+<rect width="1200" height="500" rx="20" fill="#0d2d36"/>
+<path d="M44 46l15-8 15 8-15 8zM44 51l15 8 15-8v6l-15 8-15-8z" fill="#58e4c9"/>
+<text x="92" y="58" font-size="18" fill="#58e4c9" font-weight="700" text-anchor="start">CYBER RISK INTELLIGENCE</text>
+<text x="1150" y="58" font-size="17" fill="#b4d2d6" font-weight="600" text-anchor="end">JOÃO FADDER   /   DECISION LAB</text>
+<path d="M44 91L1150 91" stroke="#31535c" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="45" y="155" font-size="42" fill="white" font-weight="700" text-anchor="start">Same spend.</text>
+<text x="45" y="204" font-size="42" fill="white" font-weight="700" text-anchor="start">Different evidence.</text>
+<text x="45" y="252" font-size="22" fill="#b4d2d6" font-weight="400" text-anchor="start">Chance of losing over R$750,000</text>
+<text x="45" y="282" font-size="22" fill="#b4d2d6" font-weight="400" text-anchor="start">in a simulated year</text>
+<text x="45" y="355" font-size="52" fill="#ffc17c" font-weight="700" text-anchor="start">19.13%</text>
+<text x="247" y="355" font-size="52" fill="#58e4c9" font-weight="700" text-anchor="start">3.67%</text>
+<text x="46" y="389" font-size="16" fill="#ffc17c" font-weight="700" text-anchor="start">INITIAL REVIEW</text>
+<text x="249" y="389" font-size="16" fill="#58e4c9" font-weight="700" text-anchor="start">AFTER RETEST</text>
+<path d="M536 376L1140 376" stroke="#31535c" stroke-width="1.5" stroke-dasharray="none"/><text x="521" y="382" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="end">0%</text><path d="M536 295L1140 295" stroke="#31535c" stroke-width="1.5" stroke-dasharray="none"/><text x="521" y="301" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="end">10%</text><path d="M536 214L1140 214" stroke="#31535c" stroke-width="1.5" stroke-dasharray="none"/><text x="521" y="220" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="end">20%</text><path d="M536 133L1140 133" stroke="#31535c" stroke-width="1.5" stroke-dasharray="none"/><text x="521" y="139" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="end">30%</text>
+<text x="536" y="407" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="middle">0</text><text x="724.75" y="407" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="middle">R$1M</text><text x="913.5" y="407" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="middle">R$2M</text><text x="1102.25" y="407" font-size="16" fill="#b4d2d6" font-weight="400" text-anchor="middle">R$3M</text>
+<path d="M677.5625 146L677.5625 376" stroke="#a5c5ce" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="687.5625" y="163" font-size="17" fill="#b4d2d6" font-weight="600" text-anchor="start">R$750k threshold</text>
+<path d="M536 137.89758399999997H658.6875V221.06967999999998H705.875V326.850496H819.125V338.152912H828.5625V368.024416H941.8125V370.71232H989V374.281504H1111.6875V376H1140" fill="none" stroke="#ffc17c" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="677.5625" cy="221.06968" r="7" fill="#ffc17c" stroke="#0d2d36" stroke-width="3"/><path d="M536 191.95944640000005H586.9625V317.15674H658.6875V346.26697360000003H709.65V356.722H819.125V369.7715536H870.0875V374.45776H941.8125V375.3985264H992.775V376H1140" fill="none" stroke="#58e4c9" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="677.5625" cy="346.26697360000003" r="7" fill="#58e4c9" stroke="#0d2d36" stroke-width="3"/>
+<path d="M44 439L1150 439" stroke="#31535c" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="45" y="477" font-size="20" fill="white" font-weight="600" text-anchor="start">R$121,000 annual control spend</text>
+<text x="1150" y="477" font-size="19" fill="#b4d2d6" font-weight="500" text-anchor="end">3 risks     /     5 controls     /     32 portfolios</text>
+</svg>

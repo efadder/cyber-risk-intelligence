@@ -17,5 +17,7 @@ jobs:
           node --check docs/app.js
           node --test tests/*.test.js
           node cli.js verify examples/decision.json
+          node assets/render.js > /tmp/decision.svg
+          diff -u assets/decision.svg /tmp/decision.svg
       - name: Cross-check 4 cases × 32 portfolios with rational arithmetic
         run: python3 tests/oracle.py
