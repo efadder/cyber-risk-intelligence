@@ -1,0 +1,275 @@
+{
+  "version": "1.0.0",
+  "unit": "BRL",
+  "inputs": {
+    "budget": 140000,
+    "stress": 15,
+    "threshold": 750000,
+    "appetite": 5,
+    "realization": 100,
+    "rto": 4,
+    "restoreHours": 5,
+    "selected": [
+      "restore",
+      "dual",
+      "scope"
+    ],
+    "evidence": {
+      "restore": {
+        "age": 7,
+        "passed": true,
+        "independent": true,
+        "inScope": true
+      },
+      "dual": {
+        "age": 7,
+        "passed": true,
+        "independent": true,
+        "inScope": true
+      },
+      "scope": {
+        "age": 42,
+        "passed": true,
+        "independent": true,
+        "inScope": true
+      },
+      "pim": {
+        "age": 7,
+        "passed": true,
+        "independent": true,
+        "inScope": true
+      },
+      "contain": {
+        "age": 7,
+        "passed": true,
+        "independent": true,
+        "inScope": true
+      }
+    }
+  },
+  "decision": {
+    "base": {
+      "outcomes": [
+        [
+          0,
+          0.650232
+        ],
+        [
+          650000,
+          0.089408
+        ],
+        [
+          900000,
+          0.112968
+        ],
+        [
+          1500000,
+          0.069768
+        ],
+        [
+          1550000,
+          0.028392
+        ],
+        [
+          2150000,
+          0.016592
+        ],
+        [
+          2400000,
+          0.022032
+        ],
+        [
+          3050000,
+          0.010608
+        ]
+      ],
+      "expected": 429350,
+      "exceed": 26.036,
+      "es95": 2441888,
+      "events": [
+        {
+          "id": "AZ",
+          "normal": 0.12,
+          "stress": 0.48,
+          "loss": 900000,
+          "annual": 0.174,
+          "expected": 156600
+        },
+        {
+          "id": "ID",
+          "normal": 0.08,
+          "stress": 0.34,
+          "loss": 1500000,
+          "annual": 0.119,
+          "expected": 178500
+        },
+        {
+          "id": "AI",
+          "normal": 0.1,
+          "stress": 0.4,
+          "loss": 650000,
+          "annual": 0.145,
+          "expected": 94250
+        }
+      ]
+    },
+    "current": {
+      "ids": [
+        "restore",
+        "dual",
+        "scope"
+      ],
+      "cost": 121000,
+      "planned": {
+        "outcomes": [
+          [
+            0,
+            0.77278944
+          ],
+          [
+            270000,
+            0.15456456
+          ],
+          [
+            650000,
+            0.03593856
+          ],
+          [
+            920000,
+            0.01290744
+          ],
+          [
+            1500000,
+            0.01611056
+          ],
+          [
+            1770000,
+            0.00578544
+          ],
+          [
+            2150000,
+            0.00116144
+          ],
+          [
+            2420000,
+            0.00074256
+          ]
+        ],
+        "expected": 115668,
+        "exceed": 3.670744,
+        "es95": 1184303,
+        "events": [
+          {
+            "id": "AZ",
+            "normal": 0.12,
+            "stress": 0.48,
+            "loss": 270000,
+            "annual": 0.174,
+            "expected": 46980
+          },
+          {
+            "id": "ID",
+            "normal": 0.015999999999999997,
+            "stress": 0.06799999999999999,
+            "loss": 1500000,
+            "annual": 0.0238,
+            "expected": 35700
+          },
+          {
+            "id": "AI",
+            "normal": 0.034999999999999996,
+            "stress": 0.13999999999999999,
+            "loss": 650000,
+            "annual": 0.05075,
+            "expected": 32988
+          }
+        ]
+      },
+      "measured": {
+        "outcomes": [
+          [
+            0,
+            0.7060464
+          ],
+          [
+            650000,
+            0.1026816
+          ],
+          [
+            900000,
+            0.1305936
+          ],
+          [
+            1500000,
+            0.0139536
+          ],
+          [
+            1550000,
+            0.0368784
+          ],
+          [
+            2150000,
+            0.0033184
+          ],
+          [
+            2400000,
+            0.0044064
+          ],
+          [
+            3050000,
+            0.0021216
+          ]
+        ],
+        "expected": 286550,
+        "exceed": 19.1272,
+        "es95": 1725102,
+        "events": [
+          {
+            "id": "AZ",
+            "normal": 0.12,
+            "stress": 0.48,
+            "loss": 900000,
+            "annual": 0.174,
+            "expected": 156600
+          },
+          {
+            "id": "ID",
+            "normal": 0.015999999999999997,
+            "stress": 0.06799999999999999,
+            "loss": 1500000,
+            "annual": 0.0238,
+            "expected": 35700
+          },
+          {
+            "id": "AI",
+            "normal": 0.1,
+            "stress": 0.4,
+            "loss": 650000,
+            "annual": 0.145,
+            "expected": 94250
+          }
+        ]
+      },
+      "total": 407550,
+      "blockers": [
+        "restore.late",
+        "scope.expired",
+        "appetite"
+      ],
+      "ready": false
+    },
+    "issues": {
+      "restore": [
+        "late"
+      ],
+      "dual": [],
+      "scope": [
+        "expired"
+      ],
+      "pim": [],
+      "contain": []
+    },
+    "best": null,
+    "feasible": 0
+  }
+}

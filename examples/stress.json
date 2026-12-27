@@ -1,0 +1,46 @@
+{
+  "budget": 140000,
+  "stress": 40,
+  "threshold": 750000,
+  "appetite": 5,
+  "realization": 100,
+  "rto": 4,
+  "restoreHours": 3,
+  "selected": [
+    "restore",
+    "dual",
+    "scope"
+  ],
+  "evidence": {
+    "restore": {
+      "age": 7,
+      "passed": true,
+      "independent": true,
+      "inScope": true
+    },
+    "dual": {
+      "age": 7,
+      "passed": true,
+      "independent": true,
+      "inScope": true
+    },
+    "scope": {
+      "age": 7,
+      "passed": true,
+      "independent": true,
+      "inScope": true
+    },
+    "pim": {
+      "age": 7,
+      "passed": true,
+      "independent": true,
+      "inScope": true
+    },
+    "contain": {
+      "age": 7,
+      "passed": true,
+      "independent": true,
+      "inScope": true
+    }
+  }
+}
